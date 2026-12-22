@@ -2,7 +2,23 @@
 
 I study data science and mostly work on computer vision. Right now I'm working on landing-spot detection for a drone parachute: when the drone fails, a small onboard computer looks for people, cars and open ground below, and helps the parachute come down where nobody is standing.
 
-When I want an app and can't find it, I write it myself. These three are open source and ready to use. Their interfaces are in Chinese.
+When I want an app and can't find it, I write it myself. These three are open source and ready to use. The plugin speaks English and Chinese, the two apps are in Chinese.
+
+<br>
+
+<p><a href="https://github.com/chen256843-arch/dsh-crossover"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crossover-dark.svg"><img src="assets/crossover-light.svg" width="100%" alt="dsh-crossover: one click on Undo next to the changed files takes them back, then a slider sets how long a conversation may get before it is shortened."></picture></a></p>
+
+Small buttons for DeepSeek Harness, right where you need them. Undo what an answer did to your files, choose when long chats are shortened, and get a ping when the work is done.
+
+[Install](https://github.com/chen256843-arch/dsh-crossover#readme) · [Source](https://github.com/chen256843-arch/dsh-crossover) · JavaScript, DSH plugin
+
+<br>
+
+<p><a href="https://github.com/chen256843-arch/roommate-privacy-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/privacy-dark.svg"><img src="assets/privacy-light.svg" width="100%" alt="Privacy Guard: when a second person leans in, the screen goes black."></picture></a></p>
+
+Blacks out your screen when someone else leans in to look. Face recognition runs on your own computer, without an account or a server.
+
+[Download](https://github.com/chen256843-arch/roommate-privacy-guard/releases/latest) · [Source](https://github.com/chen256843-arch/roommate-privacy-guard) · Python, Windows and Mac
 
 <br>
 
@@ -11,19 +27,3 @@ When I want an app and can't find it, I write it myself. These three are open so
 Makes it snow on your Windows desktop. Snow piles up on windows and the taskbar, falls off when you drag a window, and can be rolled into snowballs and snowmen with the mouse.
 
 [Download](https://github.com/chen256843-arch/xmas-desk-windows/releases/latest) · [Source](https://github.com/chen256843-arch/xmas-desk-windows) · C#
-
-<br>
-
-<p><a href="https://github.com/chen256843-arch/roommate-privacy-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/privacy-dark.svg"><img src="assets/privacy-light.svg" width="100%" alt="Privacy Guard: when a second person leans in, the screen goes black."></picture></a></p>
-
-Blacks out your screen when someone else leans in to look. Face recognition runs entirely offline on your own computer, and no images are uploaded.
-
-[Windows](https://github.com/chen256843-arch/roommate-privacy-guard) · [Mac](https://github.com/chen256843-arch/roommate-privacy-guard/tree/mac) · Python
-
-<br>
-
-<p><a href="https://github.com/chen256843-arch/astrbot_plugin_dafeiyu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/island-dark.svg"><img src="assets/island-light.svg" width="100%" alt="Dafeiyu: a floating island with a house, an old tree, a vegetable patch and a cat."></picture></a></p>
-
-A chat character for QQ who lives on a floating island. She remembers what you tell her, slowly forgets some of it, and reads, gardens and plays with her cat when nobody is around.
-
-[Source](https://github.com/chen256843-arch/astrbot_plugin_dafeiyu) · Python, AstrBot plugin
