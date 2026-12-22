@@ -6,7 +6,7 @@ When I want an app and can't find it, I write it myself. These three are open so
 
 <br>
 
-<p><a href="https://github.com/chen256843-arch/dsh-crossover"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crossover-dark.svg"><img src="assets/crossover-light.svg" width="100%" alt="dsh-crossover: the camera follows the mouse through a DSH window. Undo next to the changed files, a slider for the length of the conversation, tell me when done, shorter answers, and the commands of other tools."></picture></a></p>
+<p><a href="https://github.com/chen256843-arch/dsh-crossover#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crossover-dark.svg"><img src="assets/crossover-light.svg" width="100%" alt="dsh-crossover: the camera follows the mouse through a DSH window. Undo next to the changed files, a slider for the length of the conversation, tell me when done, shorter answers, and the commands of other tools."></picture></a></p>
 
 Small buttons for DeepSeek Harness, right where you need them. Undo what an answer did to your files, choose when long chats are shortened, and get a ping when the work is done.
 
