@@ -14,7 +14,7 @@ Small buttons for DeepSeek Harness, right where you need them. Undo what an answ
 
 <br>
 
-<p><a href="https://github.com/chen256843-arch/roommate-privacy-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/privacy-dark.svg"><img src="assets/privacy-light.svg" width="100%" alt="Privacy Guard: when a second person leans in, the screen goes black."></picture></a></p>
+<p><a href="https://github.com/chen256843-arch/roommate-privacy-guard#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/privacy-dark.svg"><img src="assets/privacy-light.svg" width="100%" alt="Privacy Guard: when a second person leans in, the screen goes black."></picture></a></p>
 
 Blacks out your screen when someone else leans in to look. Face recognition runs on your own computer, without an account or a server.
 
@@ -22,7 +22,7 @@ Blacks out your screen when someone else leans in to look. Face recognition runs
 
 <br>
 
-<p><a href="https://github.com/chen256843-arch/xmas-desk-windows"><img src="assets/xmas-desk.svg" width="100%" alt="XmasDesk: snow piles up on a window and the taskbar, next to a snowman and a penguin, with lights along the top of the screen."></a></p>
+<p><a href="https://github.com/chen256843-arch/xmas-desk-windows#readme"><img src="assets/xmas-desk.svg" width="100%" alt="XmasDesk: snow piles up on a window and the taskbar, next to a snowman and a penguin, with lights along the top of the screen."></a></p>
 
 Makes it snow on your Windows desktop. Snow piles up on windows and the taskbar, falls off when you drag a window, and can be rolled into snowballs and snowmen with the mouse.
 
