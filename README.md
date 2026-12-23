@@ -2,7 +2,7 @@
 
 I study data science and mostly work on computer vision. Right now I'm working on landing-spot detection for a drone parachute: when the drone fails, a small onboard computer looks for people, cars and open ground below, and helps the parachute come down where nobody is standing.
 
-When I want an app and can't find it, I write it myself. These three are open source and ready to use. The plugin speaks English and Chinese, the two apps are in Chinese.
+When I want an app and can't find it, I write it myself. These four are open source and ready to use. The plugin speaks English and Chinese, the three apps are in Chinese.
 
 <br>
 
@@ -19,6 +19,14 @@ Small buttons for DeepSeek Harness, right where you need them. Undo what an answ
 Blacks out your screen when someone else leans in to look. Face recognition runs on your own computer, without an account or a server.
 
 [Download](https://github.com/chen256843-arch/roommate-privacy-guard/releases/latest) · [Source](https://github.com/chen256843-arch/roommate-privacy-guard) · Python, Windows and Mac
+
+<br>
+
+<p><a href="https://github.com/chen256843-arch/cny-desk#readme"><img src="assets/cny-desk.svg" width="100%" alt="CnyDesk: three small friends light a firework on the taskbar, then fireworks fill the whole screen around the words Happy New Year in Chinese."></a></p>
+
+Brings Chinese New Year's Eve to your desktop. Small friends set off fireworks by themselves, a hungry Nian comes for the dinner, and at midnight every screen lights up.
+
+[Download](https://github.com/chen256843-arch/cny-desk/releases/latest) · [Source](https://github.com/chen256843-arch/cny-desk) · C# and Swift, Windows and Mac
 
 <br>
 
