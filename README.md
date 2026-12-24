@@ -2,7 +2,15 @@
 
 I study data science and mostly work on computer vision. Right now I'm working on landing-spot detection for a drone parachute: when the drone fails, a small onboard computer looks for people, cars and open ground below, and helps the parachute come down where nobody is standing.
 
-When I want an app and can't find it, I write it myself. These four are open source and ready to use. The plugin speaks English and Chinese, the three apps are in Chinese.
+When I want an app and can't find it, I write it myself. These five are open source and ready to use. followshot, the plugin and CnyDesk speak English and Chinese, the other two apps are in Chinese.
+
+<br>
+
+<p><a href="https://github.com/chen256843-arch/followshot#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/followshot-dark.svg"><img src="assets/followshot-light.svg" width="100%" alt="followshot: one sentence to a coding agent, it picks the shots, and a demo film appears in the README. The camera follows the mouse as it drags a line across four time zones and books a meeting."></picture></a></p>
+
+I fixed blurry, oversized README GIFs. Say one sentence to Claude Code, Codex or Cursor and get a demo film of your project: one SVG that plays by itself, stays sharp, and follows the mouse. The animations on this page are made the same way.
+
+[Install](https://github.com/chen256843-arch/followshot#readme) · [Source](https://github.com/chen256843-arch/followshot) · Python, skill for coding agents
 
 <br>
 
