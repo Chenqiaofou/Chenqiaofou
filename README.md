@@ -1,4 +1,4 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Chen. Teaching devices to see, and making desktops snow. A parachute steers clear of the people and lands on empty grass, snow piles up on a desktop, and the screen goes black when a roommate peeks over it."></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Chen. Making READMEs move, and desktops snow. A blurry picture in a README turns sharp and starts to play, snow piles up on a desktop, and the screen goes black when a roommate peeks over it."></picture></p>
 
 I study data science and mostly work on computer vision. Right now I'm working on landing-spot detection for a drone parachute: when the drone fails, a small onboard computer looks for people, cars and open ground below, and helps the parachute come down where nobody is standing.
 
