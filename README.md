@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/Chenqiaofou/pawfile#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chenqiaofou/Chenqiaofou/pet/pet-dark.svg"><img src="https://raw.githubusercontent.com/Chenqiaofou/Chenqiaofou/pet/pet-light.svg" width="100%" alt="My pet. It eats my commits."></picture></a></p>
+
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Chen. Making READMEs move, and desktops snow. A blurry picture in a README turns sharp and starts to play, snow piles up on a desktop, and the screen goes black when a roommate peeks over it."></picture></p>
 
 I study data science and mostly work on computer vision. When I want an app and can't find it, I write it myself. These six are open source and ready to use. They speak English and Chinese, except the last two apps, which are in Chinese.
