@@ -4,6 +4,14 @@ I study data science and mostly work on computer vision. When I want an app and 
 
 <br>
 
+<p><a href="https://github.com/chen256843-arch/cny-desk#readme"><img src="assets/cny-desk.svg" width="100%" alt="CnyDesk: three small friends light a firework on the taskbar, then fireworks fill the whole screen around the words Happy New Year in Chinese."></a></p>
+
+Brings Chinese New Year's Eve to your desktop. Small friends set off fireworks by themselves, a hungry Nian comes for the dinner, and at midnight every screen lights up.
+
+[Download](https://github.com/chen256843-arch/cny-desk/releases/latest) · [Source](https://github.com/chen256843-arch/cny-desk) · C# and Swift, Windows and Mac
+
+<br>
+
 <p><a href="https://github.com/chen256843-arch/followshot#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/followshot-dark.svg"><img src="assets/followshot-light.svg" width="100%" alt="followshot: one sentence to a coding agent, it picks the shots, and a demo film appears in the README. The camera follows the mouse as it drags a line across four time zones and books a meeting."></picture></a></p>
 
 I fixed blurry, oversized README GIFs. Say one sentence to Claude Code, Codex or Cursor and get a demo film of your project: one SVG that plays by itself, stays sharp, and follows the mouse. The animations on this page are made the same way.
@@ -17,14 +25,6 @@ I fixed blurry, oversized README GIFs. Say one sentence to Claude Code, Codex or
 Small buttons for DeepSeek Harness, right where you need them. Undo what an answer did to your files, choose when long chats are shortened, and get a ping when the work is done.
 
 [Install](https://github.com/chen256843-arch/dsh-crossover#readme) · [Source](https://github.com/chen256843-arch/dsh-crossover) · JavaScript, DSH plugin
-
-<br>
-
-<p><a href="https://github.com/chen256843-arch/cny-desk#readme"><img src="assets/cny-desk.svg" width="100%" alt="CnyDesk: three small friends light a firework on the taskbar, then fireworks fill the whole screen around the words Happy New Year in Chinese."></a></p>
-
-Brings Chinese New Year's Eve to your desktop. Small friends set off fireworks by themselves, a hungry Nian comes for the dinner, and at midnight every screen lights up.
-
-[Download](https://github.com/chen256843-arch/cny-desk/releases/latest) · [Source](https://github.com/chen256843-arch/cny-desk) · C# and Swift, Windows and Mac
 
 <br>
 
