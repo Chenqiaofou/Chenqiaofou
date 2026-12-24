@@ -1,6 +1,6 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Chen. Making READMEs move, and desktops snow. A blurry picture in a README turns sharp and starts to play, snow piles up on a desktop, and the screen goes black when a roommate peeks over it."></picture></p>
 
-I study data science and mostly work on computer vision. When I want an app and can't find it, I write it myself. These five are open source and ready to use. followshot, the plugin and CnyDesk speak English and Chinese, the other two apps are in Chinese.
+I study data science and mostly work on computer vision. When I want an app and can't find it, I write it myself. These six are open source and ready to use. They speak English and Chinese, except the last two apps, which are in Chinese.
 
 <br>
 
@@ -17,6 +17,14 @@ Brings Chinese New Year's Eve to your desktop. Small friends set off fireworks b
 I fixed blurry, oversized README GIFs. Say one sentence to Claude Code, Codex or Cursor and get a demo film of your project: one SVG that plays by itself, stays sharp, and follows the mouse. The animations on this page are made the same way.
 
 [Install](https://github.com/chen256843-arch/followshot#readme) · [Source](https://github.com/chen256843-arch/followshot) · Python, skill for coding agents
+
+<br>
+
+<p><a href="https://github.com/chen256843-arch/blankling#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blankling-dark.svg"><img src="assets/blankling-light.svg" width="100%" alt="blankling: three app screens that only say No data. A small character moves into each one, in the colours of the app, with a sentence and a button. Then the same character shows the loading, error and 404 screens."></picture></a></p>
+
+I fixed the bare "No data" screens that AI-built apps leave behind. Say one sentence to your coding agent and each empty screen gets a small animated scene, wired into your React, Vue, Svelte or HTML code.
+
+[Install](https://github.com/chen256843-arch/blankling#install) · [Source](https://github.com/chen256843-arch/blankling) · Python, skill for coding agents
 
 <br>
 
