@@ -24,7 +24,7 @@ I fixed blurry, oversized README GIFs. Say one sentence to Claude Code, Codex or
 
 I fixed the bare "No data" screens that AI-built apps leave behind. Say one sentence to your coding agent and each empty screen gets a small animated scene, wired into your React, Vue, Svelte or HTML code.
 
-[Install](https://github.com/chen256843-arch/blankling#install) · [Source](https://github.com/chen256843-arch/blankling) · Python, skill for coding agents
+[Install](https://github.com/chen256843-arch/blankling#start) · [Source](https://github.com/chen256843-arch/blankling) · Python, skill for coding agents
 
 <br>
 
